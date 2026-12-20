@@ -216,6 +216,7 @@ const EN={
   'Общий стол':'Shared table',
   'Закат в Португалии':'Sunset in Portugal',
   'События':'Events',
+  'Мои мероприятия':'My events',
   'Приветственное видео Наташи':'Welcome video from Natasha',
   'Бесплатные практики':'Free practices',
   'Бесплатные':'Free',
