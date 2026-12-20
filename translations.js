@@ -1,4 +1,6 @@
 const EN={
+  'Аренда всего дома — 300 € / сутки.':'Entire house — €300 / day.',
+  'Вся территория вместе с домиком на дереве — 400 € / сутки.':'Entire property including the treehouse — €400 / day.',
   '12–14 марта 2027':'12–14 March 2027',
   'Стоимость будет объявлена позже. Чтобы забронировать место заранее, напишите Наташе.':'The price will be announced later. To reserve a place in advance, write to Natasha.',
   'Н':'N',
