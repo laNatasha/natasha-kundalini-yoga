@@ -1,4 +1,6 @@
 const EN={
+  '12–14 марта 2027':'12–14 March 2027',
+  'Стоимость будет объявлена позже. Чтобы забронировать место заранее, напишите Наташе.':'The price will be announced later. To reserve a place in advance, write to Natasha.',
   'Н':'N',
   'Имя':'Name',
   'Стоимость':'Price',
@@ -177,9 +179,9 @@ const EN={
   'Работа под запрос':'Work tailored to your needs',
   'Ежедневная поддержка':'Daily support',
   'Индивидуальная работа':'One-to-one work',
-  'от 890 € / месяц':'from 890 € / month',
+  'от 690 € / месяц':'from 690 € / month',
   '290 € / месяц':'290 € / month',
-  '490 € / месяц':'490 € / month',
+  '180 € / месяц':'180 € / month',
   'Поддержка':'Support',
   'С Наташей':'With Natasha',
   'Практика':'Practice',
