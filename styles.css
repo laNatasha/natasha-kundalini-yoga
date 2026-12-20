@@ -46,3 +46,4 @@
 .language-switch button:hover,.language-switch button.active{border-bottom-color:currentColor;opacity:1}
 .language-switch button:focus-visible{outline:1px solid currentColor;outline-offset:3px}
 @media(max-width:900px){.language-switch{margin-left:auto;margin-right:4px}.menu{margin-left:5px;z-index:3}}
+.quinta-whole-house-offer>strong+strong{margin-top:14px}
