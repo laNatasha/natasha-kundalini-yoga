@@ -1,4 +1,8 @@
 const EN={
+  'РЕТРИТ В QUINTA CORREIA':'RETREAT AT QUINTA CORREIA',
+  '12–14 марта 2027':'12–14 March 2027',
+  'Три дня практики с Наташей в Quinta Correia у океана.':'Three days of practice with Natasha at Quinta Correia by the ocean.',
+  'Программа и стоимость будут объявлены позже. Чтобы забронировать место, напишите Наташе.':'The programme and price will be announced later. To book a place, write to Natasha.',
   'Н':'N',
   'Имя':'Name',
   'Стоимость':'Price',
