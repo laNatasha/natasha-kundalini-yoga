@@ -1,4 +1,5 @@
 const EN={
+  'Клуб «Сила внутри»':'Inner Strength Club',
   'Аренда всего дома — 300 € / сутки.':'Entire house — €300 / day.',
   'Вся территория вместе с домиком на дереве — 400 € / сутки.':'Entire property including the treehouse — €400 / day.',
   '12–14 марта 2027':'12–14 March 2027',

@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f2eee7">
+  <title>Клуб «Сила внутри» · Наташа Руденко</title>
+  <meta name="description" content="Закрытый клуб кундалини йоги для тех, кто устал держаться. Короткие практики дыхания, движения, звука и медитации.">
+  <meta property="og:title" content="Клуб «Сила внутри» · Наташа Руденко">
+  <meta property="og:description" content="Закрытый клуб кундалини йоги для тех, кто устал держаться. 20 € первый месяц.">
+  <meta property="og:image" content="../assets/images/practice-meditation-cover.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Prata&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#f2eee7;--paper2:#e8e1d7;--ink:#18211d;--muted:#626a64;--wine:#642e39;--gold:#b99a62;--line:rgba(24,33,29,.16);--serif:"Prata",Georgia,serif;--sans:"Manrope",Arial,sans-serif}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    img{display:block;width:100%;height:100%;object-fit:cover}
+    [data-lang-block]{display:none}
+    body[data-lang="ru"] [data-lang-block="ru"],body[data-lang="en"] [data-lang-block="en"]{display:contents}
+
+    .header{position:fixed;top:0;left:0;right:0;z-index:30;height:78px;display:flex;align-items:center;gap:28px;padding:0 4vw;background:rgba(242,238,231,.93);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .brand{font:400 20px var(--serif);letter-spacing:-.01em;white-space:nowrap}
+    .nav{display:flex;gap:26px;margin-left:auto}
+    .nav a,.lang button,.back{font-size:11px;text-transform:uppercase;letter-spacing:.13em}
+    .nav a:hover{color:var(--wine)}
+    .lang{display:flex;gap:6px;align-items:center;font-size:11px}
+    .lang button{border:0;background:none;padding:4px 1px;cursor:pointer;color:inherit;opacity:.45;border-bottom:1px solid transparent}
+    .lang button.active{opacity:1;border-bottom-color:currentColor}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:14px;padding:16px 24px;border:1px solid var(--ink);background:var(--ink);color:#fff;text-transform:uppercase;letter-spacing:.13em;font-size:10px;transition:.25s;cursor:pointer}
+    .button:hover{background:var(--wine);border-color:var(--wine)}
+    .button.light{background:transparent;color:inherit;border-color:currentColor}
+    .button.light:hover{background:#fff;color:var(--ink)}
+    .header .button{padding:12px 18px}
+
+    .hero{min-height:100svh;display:grid;grid-template-columns:1.1fr .9fr;padding-top:78px}
+    .hero-copy{padding:9vh 6vw 8vh;display:flex;flex-direction:column;justify-content:center}
+    .eyebrow{display:flex;align-items:center;gap:14px;text-transform:uppercase;letter-spacing:.22em;font-size:10px;font-weight:600;color:var(--wine);margin-bottom:26px}
+    .eyebrow:before{content:"";width:36px;height:1px;background:currentColor}
+    h1{font:400 clamp(46px,6.4vw,96px)/1.02 var(--serif);letter-spacing:-.035em;margin:0 0 28px}
+    h1 em,h2 em{font-style:italic;color:var(--wine)}
+    .hero p{max-width:540px;font-size:17px;color:var(--muted);margin:0}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin:36px 0 22px}
+    .note{font-size:13px;color:var(--muted)}
+    .hero-photo{position:relative;overflow:hidden;min-height:520px}
+    .hero-photo img{object-position:center 40%}
+
+    .section{padding:110px 6vw}
+    .soft{background:var(--paper2)}
+    .dark{background:var(--ink);color:#f2eee7}
+    h2{font:400 clamp(36px,4.6vw,66px)/1.12 var(--serif);letter-spacing:-.03em;margin:0 0 26px}
+    .grid-2{display:grid;grid-template-columns:.9fr 1.1fr;gap:8vw;align-items:start}
+    .lead{font:400 clamp(21px,2vw,30px)/1.45 var(--serif);margin:0}
+    .list{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+    .list li{padding:24px 0 24px 46px;border-bottom:1px solid var(--line);position:relative;font-size:17px}
+    .list li:before{content:"";position:absolute;left:4px;top:35px;width:22px;height:1px;background:var(--wine)}
+
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:50px}
+    .card{background:var(--paper);padding:34px 28px;min-height:190px;display:flex;flex-direction:column;justify-content:space-between}
+    .card>span{font:18px var(--serif);color:var(--gold)}
+    .card b{font:400 27px/1.2 var(--serif)}
+    .inside-text{max-width:640px;color:var(--muted);font-size:17px;margin:0}
+    .personal{margin-top:40px;padding:28px 32px;border-left:2px solid var(--wine);background:rgba(242,238,231,.6);max-width:760px}
+    .personal a{border-bottom:1px solid}
+
+    .about{display:grid;grid-template-columns:.75fr 1.25fr;gap:7vw;align-items:center}
+    .about-photo{height:620px;overflow:hidden}
+    .about-photo img{object-position:center 25%}
+    .about small{display:block;text-transform:uppercase;letter-spacing:.16em;font-size:10px;color:var(--muted);margin:-14px 0 30px}
+    .about p{color:var(--muted);font-size:16px;max-width:600px}
+
+    .tariff{max-width:620px;margin:50px auto 0;background:var(--paper);color:var(--ink);padding:48px;text-align:center}
+    .price{font:400 clamp(48px,6vw,78px)/1 var(--serif);margin:10px 0}
+    .price small{font:15px var(--sans);color:var(--muted)}
+    .tariff .after{color:var(--muted);margin:0 0 30px}
+    .center{text-align:center}
+    .dark .sub{color:#abb1ac;max-width:560px;margin:0 auto}
+    .tariff .note{margin:22px 0 0}
+
+    .final{background:var(--wine);color:#fff;text-align:center;padding:120px 8vw}
+    .final h2 em{color:#e9d6b6}
+    .final p{max-width:520px;margin:0 auto 34px;color:rgba(255,255,255,.82)}
+    .footer{background:#121a16;color:#c9ccc8;padding:36px 6vw;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;font-size:12px;letter-spacing:.08em}
+    .footer a{border-bottom:1px solid #4c544e}
+
+    @media(max-width:960px){
+      .nav{display:none}
+      .lang{margin-left:auto}
+      .header{gap:16px;height:68px}
+      .header .button{display:none}
+      .hero{grid-template-columns:1fr;padding-top:68px}
+      .hero-photo{min-height:0;height:62vh;order:-1}
+      .hero-copy{padding:48px 6vw 60px}
+      .section{padding:80px 6vw}
+      .grid-2,.about{grid-template-columns:1fr;gap:40px}
+      .cards{grid-template-columns:1fr 1fr}
+      .about-photo{height:460px}
+      .tariff{padding:36px 24px}
+      .final{padding:90px 7vw}
+    }
+    @media(max-width:520px){
+      .cards{grid-template-columns:1fr}
+      .card{min-height:0;gap:18px}
+      .hero-actions .button{width:100%}
+      .brand{font-size:17px}
+    }
+  </style>
+</head>
+<body data-lang="ru">
+  <header class="header">
+    <a class="brand" href="#top"><span data-lang-block="ru">Сила внутри</span><span data-lang-block="en">Inner Strength</span></a>
+    <nav class="nav">
+      <a href="#inside"><span data-lang-block="ru">Что внутри</span><span data-lang-block="en">What’s inside</span></a>
+      <a href="#tariffs"><span data-lang-block="ru">Тарифы</span><span data-lang-block="en">Pricing</span></a>
+      <a href="../"><span data-lang-block="ru">Сайт Наташи</span><span data-lang-block="en">Natasha’s site</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ru">RU</button><span aria-hidden="true">/</span><button type="button" data-set-lang="en">EN</button>
+    </div>
+    <a class="button" href="https://t.me/tribute/app?startapp=s1cQ1" target="_blank" rel="noopener"><span data-lang-block="ru">Вступить</span><span data-lang-block="en">Join</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span data-lang-block="ru">Закрытый клуб</span><span data-lang-block="en">Private club</span></span>
+        <h1><span data-lang-block="ru">Клуб<br><em>«Сила внутри»</em></span><span data-lang-block="en"><em>Inner Strength</em><br>Club</span></h1>
+        <p>
+          <span data-lang-block="ru">Закрытый клуб кундалини йоги для тех, кто устал держаться. Короткие практики дыхания, движения, звука и медитации — мягко, в своём темпе, без гонки.</span>
+          <span data-lang-block="en">A private Kundalini yoga club for those who are tired of holding it all together. Short practices of breath, movement, sound and meditation — gently, at your own pace, without the rush.</span>
+        </p>
+        <div class="hero-actions">
+          <a class="button" href="https://t.me/tribute/app?startapp=s1cQ1" target="_blank" rel="noopener"><span data-lang-block="ru">Вступить в клуб · 20 € первый месяц</span><span data-lang-block="en">Join the club · €20 first month</span></a>
+          <a class="button light" href="#inside"><span data-lang-block="ru">Что внутри</span><span data-lang-block="en">What’s inside</span></a>
+        </div>
+        <p class="note"><span data-lang-block="ru">Подойдёт даже тем, кто никогда не практиковал. Для мужчин и женщин.</span><span data-lang-block="en">Suitable even if you have never practised before. For men and women.</span></p>
+      </div>
+      <div class="hero-photo"><img src="../assets/images/practice-meditation-cover.jpg" alt="Наташа в медитации"></div>
+    </section>
+
+    <section class="section soft">
+      <div class="grid-2">
+        <div>
+          <span class="eyebrow"><span data-lang-block="ru">Для кого</span><span data-lang-block="en">Who it’s for</span></span>
+          <h2><span data-lang-block="ru">Это для тебя, <em>если</em></span><span data-lang-block="en">This is for you <em>if</em></span></h2>
+          <p class="lead"><span data-lang-block="ru">Клуб — место, где можно остановиться и выдохнуть. Не ещё одна программа на результат, а регулярная практика рядом с людьми, которые понимают.</span><span data-lang-block="en">The club is a place to pause and breathe out. Not another results-driven programme, but a regular practice alongside people who understand.</span></p>
+        </div>
+        <ul class="list">
+          <li><span data-lang-block="ru">Напряжение стало фоном, и ты не помнишь, каково без него</span><span data-lang-block="en">Tension has become your background, and you no longer remember life without it</span></li>
+          <li><span data-lang-block="ru">Дела есть, а сил и радости нет</span><span data-lang-block="en">There is plenty to do, but no energy or joy</span></li>
+          <li><span data-lang-block="ru">Хочешь практику, но не знаешь, с чего начать</span><span data-lang-block="en">You want a practice but don’t know where to start</span></li>
+          <li><span data-lang-block="ru">Нужна поддержка и ритм, а не очередной марафон</span><span data-lang-block="en">You need support and rhythm, not yet another marathon</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="inside">
+      <span class="eyebrow"><span data-lang-block="ru">Формат</span><span data-lang-block="en">Format</span></span>
+      <h2><span data-lang-block="ru">Что внутри <em>клуба</em></span><span data-lang-block="en">What’s inside <em>the club</em></span></h2>
+      <p class="inside-text"><span data-lang-block="ru">Закрытый канал и чат в Telegram. Всё остаётся в записи — практикуй, когда удобно.</span><span data-lang-block="en">A private Telegram channel and chat. Everything stays recorded — practise whenever it suits you.</span></p>
+      <div class="cards">
+        <div class="card"><span>01</span><b><span data-lang-block="ru">Дыхание</span><span data-lang-block="en">Breath</span></b></div>
+        <div class="card"><span>02</span><b><span data-lang-block="ru">Движение</span><span data-lang-block="en">Movement</span></b></div>
+        <div class="card"><span>03</span><b><span data-lang-block="ru">Звук</span><span data-lang-block="en">Sound</span></b></div>
+        <div class="card"><span>04</span><b><span data-lang-block="ru">Медитация</span><span data-lang-block="en">Meditation</span></b></div>
+      </div>
+      <p class="personal"><span data-lang-block="ru">Хочешь свою 40-дневную практику? Её я подбираю индивидуально, под твой запрос — <a href="https://t.me/rudenkonatashenka" target="_blank" rel="noopener">напиши мне</a>.</span><span data-lang-block="en">Want your own 40-day practice? I choose it individually for your request — <a href="https://t.me/rudenkonatashenka" target="_blank" rel="noopener">write to me</a>.</span></p>
+    </section>
+
+    <section class="section soft">
+      <div class="about">
+        <div class="about-photo"><img src="../assets/images/online-practice.jpg" alt="Наташа Руденко"></div>
+        <div>
+          <span class="eyebrow"><span data-lang-block="ru">Ведущая</span><span data-lang-block="en">Your teacher</span></span>
+          <h2><span data-lang-block="ru">Наташа Руденко</span><span data-lang-block="en">Natasha Rudenko</span></h2>
+          <small><span data-lang-block="ru">Учитель кундалини йоги</span><span data-lang-block="en">Kundalini yoga teacher</span></small>
+          <p class="lead"><span data-lang-block="ru">Когда-то я сама жила в постоянном напряжении. Новая страна, ни языка, ни знакомых, всё с нуля.</span><span data-lang-block="en">I used to live in constant tension myself. A new country, no language, no friends — starting everything from scratch.</span></p>
+          <p><span data-lang-block="ru">Я искала, что поможет, — и пришла к кундалини йоге. Разобралась со своей нервной системой, а теперь помогаю другим. Веду онлайн-группы и ретриты, работаю с мужчинами и женщинами.</span><span data-lang-block="en">I searched for what would help — and found Kundalini yoga. I sorted out my own nervous system, and now I help others. I lead online groups and retreats and work with both men and women.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark" id="tariffs">
+      <div class="center">
+        <span class="eyebrow" style="justify-content:center;color:var(--gold)"><span data-lang-block="ru">Подписка</span><span data-lang-block="en">Subscription</span></span>
+        <h2><span data-lang-block="ru">Тарифы</span><span data-lang-block="en">Pricing</span></h2>
+        <p class="sub"><span data-lang-block="ru">Подписка продлевается автоматически. Отменить можно в любой момент в боте Tribute.</span><span data-lang-block="en">The subscription renews automatically. You can cancel at any time in the Tribute bot.</span></p>
+      </div>
+      <div class="tariff">
+        <span class="eyebrow" style="justify-content:center"><span data-lang-block="ru">Первый месяц</span><span data-lang-block="en">First month</span></span>
+        <div class="price">20 € <small><span data-lang-block="ru">/ месяц</span><span data-lang-block="en">/ month</span></small></div>
+        <p class="after"><span data-lang-block="ru">далее 25 € в месяц</span><span data-lang-block="en">then €25 per month</span></p>
+        <a class="button" href="https://t.me/tribute/app?startapp=s1cQ1" target="_blank" rel="noopener"><span data-lang-block="ru">Выбрать тариф и вступить</span><span data-lang-block="en">Choose a plan and join</span></a>
+        <p class="note"><span data-lang-block="ru">Принимаются российские и зарубежные карты. После оплаты бот сразу пришлёт ссылку на канал и чат.</span><span data-lang-block="en">Russian and international cards are accepted. After payment, the bot immediately sends you the link to the channel and chat.</span></p>
+      </div>
+    </section>
+
+    <section class="final">
+      <h2><span data-lang-block="ru">Иногда самый важный шаг — <em>просто начать дышать</em></span><span data-lang-block="en">Sometimes the most important step is <em>simply to start breathing</em></span></h2>
+      <p><span data-lang-block="ru">Участникам клуба — скидка на онлайн-группу и ретрит «Внутренняя сила».</span><span data-lang-block="en">Club members get a discount on the online group and the March retreat.</span></p>
+      <a class="button light" href="https://t.me/tribute/app?startapp=s1cQ1" target="_blank" rel="noopener"><span data-lang-block="ru">Вступить в клуб</span><span data-lang-block="en">Join the club</span></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span><span data-lang-block="ru">Клуб «Сила внутри» · Наташа Руденко</span><span data-lang-block="en">Inner Strength Club · Natasha Rudenko</span></span>
+    <span>Instagram: <a href="https://www.instagram.com/la.natasha_" target="_blank" rel="noopener">@la.natasha_</a></span>
+    <a href="../"><span data-lang-block="ru">← Сайт Наташи</span><span data-lang-block="en">← Natasha’s website</span></a>
+  </footer>
+
+  <script>
+    (function(){
+      var KEY='natasha-site-language';
+      var TITLES={ru:'Клуб «Сила внутри» · Наташа Руденко',en:'Inner Strength Club · Natasha Rudenko'};
+      function apply(lang,updateHash){
+        document.body.dataset.lang=lang;
+        document.documentElement.lang=lang;
+        document.title=TITLES[lang];
+        document.querySelectorAll('[data-set-lang]').forEach(function(b){
+          var on=b.dataset.setLang===lang;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));
+        });
+        try{localStorage.setItem(KEY,lang)}catch(e){}
+        if(updateHash)history.replaceState(null,'',location.pathname+location.search+'#'+lang);
+      }
+      function fromHash(){var h=location.hash.slice(1);return h==='ru'||h==='en'?h:null}
+      var saved=null;try{saved=localStorage.getItem(KEY)}catch(e){}
+      apply(fromHash()||(saved==='en'?'en':'ru'),false);
+      document.querySelectorAll('[data-set-lang]').forEach(function(b){
+        b.addEventListener('click',function(){apply(b.dataset.setLang,true)});
+      });
+      window.addEventListener('hashchange',function(){var l=fromHash();if(l)apply(l,false)});
+    })();
+  </script>
+</body>
+</html>
